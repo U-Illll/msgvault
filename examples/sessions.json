@@ -1,0 +1,4 @@
+[
+  {"chatType": 1, "peerUid": "u_example_friend", "peerUin": "10001", "name": "示例好友"},
+  {"chatType": 2, "peerUid": "123456789", "peerUin": "123456789", "name": "示例群聊"}
+]

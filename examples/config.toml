@@ -1,0 +1,21 @@
+# msgvault example config — copy to ~/.config/msgvault/config.toml
+# Every value here is optional; commands without config report "not configured".
+
+[mail.accounts.school]
+host = "imap.exmail.qq.com"
+port = 993
+# line 1 = login user, line 2 = authorization code / app password
+cred_file = "~/.config/msgvault/secrets/school.cred"
+# Alternatively:
+# user = "you@example.edu"
+# password_file = "~/.config/msgvault/secrets/school.code"
+# password = ""                       # prefer file/env: MSGVAULT_MAIL_SCHOOL_PASSWORD
+
+[qq]
+base_url = "http://127.0.0.1:40653"
+token_file = "~/.qq-chat-exporter/security.json"
+# token = ""                          # or MSGVAULT_QQ_TOKEN
+
+[wechat]
+decrypted_dir = "~/.local/share/msgvault/wechat/decrypted"
+# self_id = "wxid_xxxxxxxxxxxx"

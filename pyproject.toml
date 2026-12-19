@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msgvault"
+version = "0.1.0"
+description = "Agent-friendly unified archive CLI for email (IMAP), QQ (qce) and WeChat (local DB)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "msgvault contributors" }]
+keywords = ["cli", "agent", "archive", "imap", "qq", "wechat", "mcp"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Communications",
+  "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+# WeChat local-DB support: zstd 解压 message_content + SQLCipher 页解密
+wechat = ["zstandard>=0.21", "pycryptodome>=3.19"]
+
+[project.scripts]
+msgvault = "msgvault.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

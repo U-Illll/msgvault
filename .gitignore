@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Secrets & personal data — never commit
+*.cred
+credentials*
+secrets/
+*.eml
+*.sqlite
+*.db
+*.db-wal
+*.db-shm
+all_keys.json
+state/
+archive/
+out/
+
+# Local tooling
+.idea/
+.vscode/
+.DS_Store
